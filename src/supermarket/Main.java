@@ -1,4 +1,3 @@
-
 package supermarket;
 
 import java.time.LocalDateTime;
