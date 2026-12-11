@@ -1,4 +1,4 @@
-Supermarket Distribution and Stock Optimisation System
+# Supermarket Distribution and Stock Optimisation System
 
 This project implements a supermarket distribution
 and stock optimisation system using Java.
